@@ -8,27 +8,27 @@
 
 ## 1. Projenin Amacı
 
-Raf Takip Uygulaması, mağaza ve depo personelinin raflardaki ürünlerin doluluk oranlarını takip etmesini ve raf yönetimini kolaylaştırmasını amaçlayan mobil bir uygulamadır.
+Raf Takip Uygulaması, mağaza ve depo personelinin raflardaki ürünlerin doluluk oranlarını takip etmesini ve raf yönetimini kolaylaştırmasını amaçlayan bir mobil uygulamadır.
 
-Uygulama sayesinde kullanıcılar raf ekleyebilir, mevcut raf bilgilerini güncelleyebilir, rafları silebilir ve doluluk oranlarını takip edebilir. Kritik doluluk seviyesine ulaşan raflar görsel olarak belirlenerek kullanıcıların gerekli dolum işlemlerini zamanında yapması sağlanır.
+Uygulama sayesinde kullanıcılar yeni raflar ekleyebilir, mevcut raf bilgilerini güncelleyebilir, rafları silebilir ve doluluk oranlarını takip edebilir. Kritik doluluk seviyesine ulaşan raflar belirlenerek gerekli dolum işlemlerinin zamanında yapılması sağlanır.
 
 ## 2. Projenin Özellikleri
 
 Uygulamada aşağıdaki özellikler bulunmaktadır:
 
-- **Kullanıcı Kayıt ve Giriş:** E-posta ve şifre ile kullanıcı hesabı oluşturma ve giriş yapma.
-- **Raf Ekleme:** Ürün adı, kategori, raf konumu, barkod ve doluluk oranı bilgileriyle yeni raf oluşturma.
-- **Raf Listeleme:** Sisteme kaydedilen rafları görüntüleme.
-- **Raf Güncelleme:** Mevcut raf bilgilerini düzenleme.
-- **Raf Silme:** İstenmeyen raf kayıtlarını silme.
-- **Doluluk Takibi:** Rafların doluluk oranlarını yüzde olarak görüntüleme.
-- **Kritik Seviye Uyarısı:** Doluluk oranı %20'nin altına düşen rafları kritik olarak gösterme.
-- **Barkod Okutma:** Mobil cihazın kamerasını kullanarak ürün barkodlarını tarama.
-- **Ürün Arama:** Barkod numarası üzerinden Open Food Facts API ile ürün bilgilerini sorgulama.
-- **Rafa Ürün Ekleme:** Bulunan ürünün adını, kategorisini ve barkodunu raf ekleme formuna otomatik aktarma.
-- **Arama ve Filtreleme:** Raf kayıtları arasında arama yapma ve kritik rafları görüntüleme.
-- **İşlem Geçmişi:** Raf ekleme, güncelleme, dolum ve silme işlemlerini kayıt altında tutma.
-- **Veri Saklama:** Raf ve işlem bilgilerinin Firebase Firestore üzerinde saklanması.
+- E-posta ve şifre ile kullanıcı kaydı ve girişi.
+- Yeni raf ekleme, rafları listeleme, güncelleme ve silme.
+- Ürün adı, kategori, raf konumu ve doluluk oranı bilgilerini kaydetme.
+- Raf doluluk oranlarını yüzde olarak takip etme.
+- Doluluk oranı %20'nin altına düşen raflar için kritik seviye uyarısı.
+- Mobil cihaz kamerasıyla barkod okutma.
+- Barkod numarasını manuel girerek ürün arama.
+- Open Food Facts API ile barkod üzerinden ürün bilgisi getirme.
+- Bulunan ürün bilgilerini raf ekleme formuna aktarma.
+- Kamera ile raf fotoğrafı çekme ve çekilen fotoğrafı ekranda görüntüleme.
+- Raflar arasında arama ve kritik rafları filtreleme.
+- Raf ekleme, güncelleme, dolum ve silme işlemlerini geçmişte görüntüleme.
+- Firebase Firestore ile verileri bulutta saklama.
 
 ## 3. Kullanılan Teknolojiler ve Araçlar
 
@@ -40,8 +40,8 @@ Uygulamada aşağıdaki özellikler bulunmaktadır:
 | React Navigation | Ekranlar arası geçiş |
 | Firebase Authentication | Kullanıcı kayıt ve giriş işlemleri |
 | Firebase Firestore | Verilerin bulutta saklanması |
-| AsyncStorage | Oturum bilgilerinin cihazda saklanması |
-| Expo Camera | Barkod tarama işlemi |
+| AsyncStorage | Oturum bilgilerinin saklanması |
+| Expo Camera | Kamera ve barkod tarama işlemleri |
 | Open Food Facts API | Barkod üzerinden ürün bilgisi getirme |
 
 ## 4. Uygulama Ekranları
@@ -49,13 +49,12 @@ Uygulamada aşağıdaki özellikler bulunmaktadır:
 Uygulama aşağıdaki temel ekranlardan oluşmaktadır:
 
 1. **Giriş Ekranı:** Kullanıcıların hesaplarına giriş yapmasını sağlar.
-2. **Kayıt Ekranı:** Yeni kullanıcı hesabı oluşturulmasını sağlar.
-3. **Ana Sayfa:** Toplam raf sayısı ve kritik raf sayısı gibi özet bilgileri gösterir.
-4. **Raflar Ekranı:** Kayıtlı rafların listelenmesini ve aranmasını sağlar.
-5. **Raf Formu:** Yeni raf ekleme ve mevcut raf bilgilerini güncelleme işlemlerini gerçekleştirir.
-6. **Ürün ve Barkod Ekranı:** Barkod okutarak veya numarasını girerek ürün bilgilerini sorgular.
-7. **İşlem Geçmişi Ekranı:** Gerçekleştirilen raf işlemlerini listeler.
-8. **Profil Ekranı:** Kullanıcı hesabıyla ilgili işlemleri içerir.
+2. **Ana Sayfa:** Toplam raf sayısı ve kritik raf sayısı gibi özet bilgileri gösterir.
+3. **Raf Listesi:** Sisteme kaydedilen rafların görüntülenmesini ve aranmasını sağlar.
+4. **Raf Ekleme Ekranı:** Yeni raf oluşturma, raf bilgilerini düzenleme ve kamera ile fotoğraf çekme işlemlerini gerçekleştirir.
+5. **Barkod ve Ürün Ekranı:** Barkod okutarak veya barkod numarası girerek ürün bilgilerini sorgular.
+6. **İşlem Geçmişi Ekranı:** Gerçekleştirilen raf işlemlerini listeler.
+7. **Profil Ekranı:** Kullanıcı hesabıyla ilgili işlemleri içerir.
 
 ## 5. Kurulum ve Çalıştırma
 
@@ -71,7 +70,7 @@ Uygulama aşağıdaki temel ekranlardan oluşmaktadır:
 
 1. Proje dosyaları bilgisayara indirilir.
 2. Proje klasörü Visual Studio Code ile açılır.
-3. Terminal üzerinden bağımlılıklar yüklenir:
+3. Terminal üzerinden gerekli paketler yüklenir:
 
 ```bash
 npm install
@@ -79,48 +78,59 @@ npm install
 
 4. Firebase Console üzerinden yeni bir Firebase projesi oluşturulur.
 5. Authentication bölümünden E-posta/Şifre ile giriş etkinleştirilir.
-6. Firestore Database oluşturulur ve `firestore.rules` dosyasındaki kurallar Firebase'e eklenir.
-7. Firebase Web uygulaması yapılandırma bilgileri `.env` dosyasına girilir. Bu dosya GitHub'a yüklenmemelidir.
-8. Uygulama aşağıdaki komutla başlatılır:
+6. Firestore Database oluşturulur.
+7. Projedeki `firestore.rules` dosyasının içeriği Firebase Firestore Rules bölümüne eklenip yayımlanır.
+8. Firebase proje ayarlarından Web uygulaması oluşturulur.
+9. `.env.example` dosyası `.env` adıyla kopyalanır ve Firebase yapılandırma bilgileri ilgili alanlara girilir.
+10. Uygulama aşağıdaki komutla başlatılır:
 
 ```bash
 npx expo start
 ```
 
-9. Terminalde görüntülenen QR kod Expo Go uygulamasıyla okutularak mobil uygulama çalıştırılır.
+11. Terminalde oluşan QR kod Expo Go uygulamasıyla okutularak mobil uygulama çalıştırılır.
+
+**Not:** Gerçek Firebase bilgilerini içeren `.env` dosyası GitHub'a yüklenmemelidir. Yalnızca boş değişkenleri içeren `.env.example` dosyası paylaşılmalıdır.
 
 ## 6. Veri Güvenliği
 
 - Kullanıcı kimlik doğrulaması Firebase Authentication ile gerçekleştirilir.
 - Raf ve işlem verileri Firebase Firestore üzerinde saklanır.
+- Firestore erişimi güvenlik kurallarıyla sınırlandırılır.
 - Firebase yapılandırma bilgileri yerel `.env` dosyasında tutulur.
-- `.env` dosyası GitHub deposuna yüklenmez.
-- `.gitignore` dosyası kullanılarak gereksiz ve gizli dosyaların sürüm kontrolüne eklenmesi önlenir.
+- `.gitignore` dosyası kullanılarak gizli ve gereksiz dosyaların GitHub'a yüklenmesi önlenir.
 
 ## 7. Ekran Görüntüleri
 
-Uygulamanın ekran görüntüleri `docs/` klasöründe bulunmaktadır.
+Uygulamanın temel ekranlarına ait görüntüler `docs/` klasöründe bulunmaktadır.
 
-Bu bölümde aşağıdaki ekranlara ait görüntüler yer alacaktır:
-
-- Giriş ekranı
-- Ana sayfa
-- Raf listesi
-- Raf ekleme ve düzenleme
-- Ürün ve barkod işlemleri
-- İşlem geçmişi
+- Giriş Ekranı
+- Ana Sayfa
+- Raf Listesi
+- Raf Ekleme Ekranı
+- Profil Ekranı
 
 ## 8. Demo Videosu
 
-Uygulamanın temel özelliklerini gösteren demo videosunun bağlantısı:
+Demo videosunda uygulamanın temel kullanım adımları ve özellikleri gösterilecektir.
 
-**Video bağlantısı:** Henüz eklenmedi.
+Videoda aşağıdaki işlemlere yer verilecektir:
+
+- Kullanıcı kaydı ve girişi.
+- Ana sayfanın ve raf listesinin görüntülenmesi.
+- Yeni raf ekleme ve raf bilgilerini güncelleme.
+- Kamera ile raf fotoğrafı çekme.
+- Barkod okutma ve ürün bilgilerini getirme.
+- Ürünü rafa ekleme.
+- Kritik raf uyarılarını görüntüleme.
+- Raf dolum işlemi gerçekleştirme.
+- İşlem geçmişini görüntüleme.
+
+**Demo Video Bağlantısı:** (Video bağlantısı eklenecek.)
 
 ## 9. Yapay Zekâ Kullanım Beyanı
 
-Bu projenin geliştirilme sürecinde yapay zekâ araçlarından kod geliştirme, hata ayıklama, teknik konuları anlama ve dokümantasyon hazırlama aşamalarında destek alınmıştır.
-
-Kullanılan yapay zekâ araçları ve katkıları, proje geliştirme sürecinde gerçekten yararlanılan araçlara göre belirtilmiştir.
+Bu projenin geliştirilme sürecinde yapay zekâ araçlarından kod geliştirme, hata ayıklama, teknik konuları anlama ve dokümantasyon hazırlama aşamalarında destek alınmıştır. Projenin geliştirme sürecinde kullanılan araçlar ve katkıları gerçeğe uygun şekilde belirtilmiştir.
 
 ## 10. Sonuç
 
@@ -128,4 +138,6 @@ Raf Takip Uygulaması, mağaza ve depo ortamlarında raf doluluk oranlarının i
 
 Firebase altyapısı sayesinde veriler bulut ortamında saklanırken, barkod okuma ve Open Food Facts API entegrasyonu sayesinde ürün bilgilerine hızlı bir şekilde ulaşılabilmektedir.
 
-Proje, mobil programlama kapsamında React Native ve TypeScript kullanılarak geliştirilmiştir.
+Kamera özelliği sayesinde rafların fotoğrafları çekilerek uygulama içerisinde görüntülenebilmektedir.
+
+Proje, BGP 201 Mobil Programlama dersi kapsamında React Native ve TypeScript kullanılarak geliştirilmiştir.
