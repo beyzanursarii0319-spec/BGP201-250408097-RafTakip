@@ -115,7 +115,7 @@ Uygulamanın temel ekranlarına ait görüntüler `docs/` klasöründe bulunmakt
 
 Uygulamanın çalışma mantığını ve temel özelliklerini gösteren demo videosu `docs` klasöründe bulunmaktadır.
 
-**Video dosyası:** [demoraf.mp4](docs/demoraf.mp4)
+**Video dosyası:** [Demoraf.mp4](docs/Demoraf.mp4)
 
 
 ## 9. Yapay Zekâ Kullanım Beyanı
