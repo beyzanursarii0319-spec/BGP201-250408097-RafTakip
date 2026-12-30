@@ -102,16 +102,25 @@ npx expo start
 
 ## 7. Ekran Görüntüleri
 
-Uygulamanın temel ekranlarına ait görüntüler `docs/` klasöründe bulunmaktadır.
+Uygulamanın temel ekranlarına ait görüntüler aşağıda verilmiştir.
 
-- Giriş Ekranı
-- Ana Sayfa
-- Raf Listesi
-- Ürünler
-- Geçmiş
-- Profil Ekranı
+### Giriş Ekranı
+![Giriş Ekranı](docs/giris.jpeg)
 
+### Ana Sayfa
+![Ana Sayfa](docs/anasayfa.jpeg)
 
+### Raf Listesi
+![Raf Listesi](docs/raflar.jpeg)
+
+### Ürünler
+![Ürünler](docs/urunler.jpeg)
+
+### İşlem Geçmişi
+![İşlem Geçmişi](docs/gecmis.jpeg)
+
+### Profil
+![Profil](docs/profil.jpeg)
 ## 8. Demo Videosu
 
 Uygulamanın çalışma mantığını ve temel özelliklerini gösteren demo videosu `docs` klasöründe bulunmaktadır.
