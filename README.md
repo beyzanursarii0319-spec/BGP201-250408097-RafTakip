@@ -107,7 +107,8 @@ Uygulamanın temel ekranlarına ait görüntüler `docs/` klasöründe bulunmakt
 - Giriş Ekranı
 - Ana Sayfa
 - Raf Listesi
-- Raf Ekleme Ekranı
+- Ürünler
+- Geçmiş
 - Profil Ekranı
 
 
