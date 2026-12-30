@@ -110,23 +110,13 @@ Uygulamanın temel ekranlarına ait görüntüler `docs/` klasöründe bulunmakt
 - Raf Ekleme Ekranı
 - Profil Ekranı
 
+
 ## 8. Demo Videosu
 
-Demo videosunda uygulamanın temel kullanım adımları ve özellikleri gösterilecektir.
+Uygulamanın çalışma mantığını ve temel özelliklerini gösteren demo videosu `docs` klasöründe bulunmaktadır.
 
-Videoda aşağıdaki işlemlere yer verilecektir:
+**Video dosyası:** [demoraf.mp4](docs/demoraf.mp4)
 
-- Kullanıcı kaydı ve girişi.
-- Ana sayfanın ve raf listesinin görüntülenmesi.
-- Yeni raf ekleme ve raf bilgilerini güncelleme.
-- Kamera ile raf fotoğrafı çekme.
-- Barkod okutma ve ürün bilgilerini getirme.
-- Ürünü rafa ekleme.
-- Kritik raf uyarılarını görüntüleme.
-- Raf dolum işlemi gerçekleştirme.
-- İşlem geçmişini görüntüleme.
-
-**Demo Video Bağlantısı:** (Video bağlantısı eklenecek.)
 
 ## 9. Yapay Zekâ Kullanım Beyanı
 
