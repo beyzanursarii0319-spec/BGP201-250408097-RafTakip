@@ -131,6 +131,7 @@ Uygulamanın çalışma mantığını ve temel özelliklerini gösteren demo vid
 ## 9. Yapay Zekâ Kullanım Beyanı
 
 Bu projenin geliştirilme sürecinde yapay zekâ araçlarından kod geliştirme, hata ayıklama, teknik konuları anlama ve dokümantasyon hazırlama aşamalarında destek alınmıştır. Projenin geliştirme sürecinde kullanılan araçlar ve katkıları gerçeğe uygun şekilde belirtilmiştir.
+ChatGbt,Claude yararlanılan yapay zekalardır.
 
 ## 10. Sonuç
 
