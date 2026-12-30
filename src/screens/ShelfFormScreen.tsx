@@ -1,4 +1,5 @@
 
+
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useRef, useState } from 'react';
 import {
@@ -7,6 +8,7 @@ import {
   View,
   Image,
   StyleSheet,
+  Alert,
 } from 'react-native';
 import { CameraView, useCameraPermissions } from 'expo-camera';
 
@@ -41,18 +43,22 @@ export default function ShelfFormScreen({ route, navigation }: Props) {
   const [photoUri, setPhotoUri] = useState<string | null>(null);
 
   const openCamera = async () => {
-    if (!permission?.granted) {
-      const result = await requestPermission();
+  try {
+    const result = await requestPermission();
 
-      if (!result.granted) {
-        setErrors({ general: 'Kamera izni verilmedi.' });
-        return;
-      }
+    if (!result.granted) {
+      Alert.alert(
+        'Kamera izni gerekli',
+        'Kamera kullanabilmek için izin vermelisin.'
+      );
+      return;
     }
 
-    setErrors({});
     setCameraOpen(true);
-  };
+  } catch (error) {
+    Alert.alert('Hata', String(error));
+  }
+};
 
   const takePhoto = async () => {
     try {
